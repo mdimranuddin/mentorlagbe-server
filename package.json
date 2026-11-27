@@ -1,0 +1,20 @@
+{
+  "name": "mentorlagbe-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "seed": "node seed.js",
+    "make-admin": "node make-admin.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jose": "^5.9.6",
+    "mongodb": "^6.9.0",
+    "stripe": "^17.0.0"
+  },
+  "type": "module"
+}
