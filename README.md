@@ -57,4 +57,12 @@ npm run dev
 | Tutor + Student | POST /api/subscription/activate (verifies the payment with Stripe) |
 
 ## Environment variables
-See `.env.example` in both folders. Never commit real keys.
+
+Create `server/.env` with these names (use your own values, never commit them):
+
+```
+PORT=5000
+MONGODB_URI=
+CLIENT_URL=
+STRIPE_SECRET_KEY=
+```
