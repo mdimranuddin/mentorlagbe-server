@@ -22,6 +22,9 @@ Admins approve posts, manage roles and track Stripe revenue.
 ## Tech
 Next.js (App Router, TypeScript), Tailwind CSS, Better Auth, Express, MongoDB, Stripe, ImgBB, Sonner, Lucide
 
+## npm packages
+**Server:** express, cors, dotenv, jose, mongodb, stripe
+
 ## Collections
 users, tuitions, applications, payments
 
