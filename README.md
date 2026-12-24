@@ -1,18 +1,21 @@
+# ⚙️ MentorLagbe — Smart Tuition Platform (Server)
 
-# ⚙️ MentorLagbe — Server
+> REST API for **MentorLagbe**, a tuition marketplace for Bangladesh. **Secure, role-based and Stripe-verified.**
 
-**REST API for the MentorLagbe Smart Tuition & Mentorship Platform**
+<img src="https://img.shields.io/badge/Express.js-API-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/MongoDB-Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Stripe-Test_Mode-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe">
+<img src="https://img.shields.io/badge/Auth-JWT-orange?style=flat-square" alt="JWT">
+<img src="https://img.shields.io/badge/Vercel-Deployed-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
 
-Secure, role-based endpoints for tuitions, applications, users and Stripe payments.
+## 🌐 Live Links
 
-<img src="https://img.shields.io/badge/Node.js-Express-000000?logo=express&logoColor=white" alt="Express">
-<img src="https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb&logoColor=white" alt="MongoDB">
-<img src="https://img.shields.io/badge/Auth-JWT_and_JWKS-7655F7" alt="JWT">
-<img src="https://img.shields.io/badge/Payments-Stripe-635BFF?logo=stripe&logoColor=white" alt="Stripe">
-<img src="https://img.shields.io/badge/Hosted_on-Vercel-000000?logo=vercel&logoColor=white" alt="Vercel">
-
-**[🔌 Live API](https://mentorlagbe-server-nine-ivory.vercel.app)** · **[🌐 Live site](https://mentorlagbe-client-nu.vercel.app)** · **[💻 Client repo](https://github.com/mdimranuddin/mentorlagbe-client)**
-
+| | Link |
+|---|---|
+| 🔌 Live API | https://mentorlagbe-server-nine-ivory.vercel.app |
+| 🚀 Live Site | https://mentorlagbe-client-nu.vercel.app |
+| ⚙️ Server Repository | https://github.com/mdimranuddin/mentorlagbe-server |
+| 🖥️ Client Repository | https://github.com/mdimranuddin/mentorlagbe-client |
 
 ---
 
