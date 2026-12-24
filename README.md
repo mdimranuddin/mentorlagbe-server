@@ -1,4 +1,3 @@
-<div align="center">
 
 # ⚙️ MentorLagbe — Server
 
@@ -14,7 +13,6 @@ Secure, role-based endpoints for tuitions, applications, users and Stripe paymen
 
 **[🔌 Live API](https://mentorlagbe-server-nine-ivory.vercel.app)** · **[🌐 Live site](https://mentorlagbe-client-nu.vercel.app)** · **[💻 Client repo](https://github.com/mdimranuddin/mentorlagbe-client)**
 
-</div>
 
 ---
 
