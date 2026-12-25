@@ -195,4 +195,6 @@ Create `.env` with these names. Use your own values and never commit them.
 
 ## 👤 Author
 
-Built by **[mdimranuddin](https://github.com/mdimranuddin)** as a full stack project with Next.js, Express and MongoDB.
+**Mohammad Imran Uddin**                           
+
+🐙 [GitHub](https://github.com/mdimranuddin) · 💼 [LinkedIn](https://www.linkedin.com/in/mohammadimranuddin) · 🌐 [Portfolio](https://mdimranuddin.vercel.app)
